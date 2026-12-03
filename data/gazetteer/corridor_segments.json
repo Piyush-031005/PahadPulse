@@ -1,0 +1,147 @@
+{
+  "corridor_id": "UK_PTG_NH9_01",
+  "corridor_name": "Pithoragarh - Dharchula - Tawaghat (NH-9)",
+  "region": "Pithoragarh District, Uttarakhand, India",
+  "status": "gazetteer_v0_pending_gate_a_field_check",
+  "geometry_note": "Approximate node coordinates compiled from verified public gazetteer sources; refine with exact OpenStreetMap polyline export and local driver validation during Gate A.",
+  "secondary_candidate_corridor_post_mvp": {
+    "corridor_id": "UK_PTG_NH9_02_FUTURE",
+    "corridor_name": "Tanakpur - Champawat - Swala - Ghat - Pithoragarh (NH-9)",
+    "notes": "Notorious landslide zones (Swala, Chalthi, Ghat); deferred until Corridor 01 passes MVP and Gate A/D validation."
+  },
+  "segments": [
+    {
+      "segment_id": "SEG_PTG_01",
+      "order": 1,
+      "name": "Pithoragarh - Ogla",
+      "highway": "NH-9",
+      "start_place": "Pithoragarh",
+      "end_place": "Ogla",
+      "start_coords": [29.5828, 80.2182],
+      "end_coords": [29.7720, 80.2850],
+      "approx_distance_km": 42,
+      "intermediate_places": ["Satgarh", "Kanalichhina", "Charma", "Devalthal"],
+      "bridges": [],
+      "direction_labels": {
+        "outbound": "towards_dharchula",
+        "inbound": "towards_pithoragarh"
+      },
+      "sparse_coverage_default": false,
+      "field_verified": false
+    },
+    {
+      "segment_id": "SEG_PTG_02",
+      "order": 2,
+      "name": "Ogla - Askot",
+      "highway": "NH-9",
+      "start_place": "Ogla",
+      "end_place": "Askot",
+      "start_coords": [29.7720, 80.2850],
+      "end_coords": [29.7700, 80.3500],
+      "approx_distance_km": 9,
+      "intermediate_places": ["Narayan Nagar", "Askot Musk Deer Sanctuary edge"],
+      "bridges": ["Gori Ganga Bridge (Askot)"],
+      "direction_labels": {
+        "outbound": "towards_dharchula",
+        "inbound": "towards_pithoragarh"
+      },
+      "sparse_coverage_default": false,
+      "field_verified": false
+    },
+    {
+      "segment_id": "SEG_PTG_03",
+      "order": 3,
+      "name": "Askot - Jauljibi",
+      "highway": "NH-9",
+      "start_place": "Askot",
+      "end_place": "Jauljibi",
+      "start_coords": [29.7700, 80.3500],
+      "end_coords": [29.7519, 80.3778],
+      "approx_distance_km": 12,
+      "intermediate_places": ["Kali-Gori Sangam"],
+      "bridges": ["Jauljibi Kali Bridge", "Gori River Confluence Crossing"],
+      "direction_labels": {
+        "outbound": "towards_dharchula",
+        "inbound": "towards_pithoragarh"
+      },
+      "sparse_coverage_default": false,
+      "field_verified": false
+    },
+    {
+      "segment_id": "SEG_PTG_04",
+      "order": 4,
+      "name": "Jauljibi - Baluwakot",
+      "highway": "NH-9",
+      "start_place": "Jauljibi",
+      "end_place": "Baluwakot",
+      "start_coords": [29.7519, 80.3778],
+      "end_coords": [29.8082, 80.4390],
+      "approx_distance_km": 15,
+      "intermediate_places": ["Kali Valley riverside stretch"],
+      "bridges": [],
+      "direction_labels": {
+        "outbound": "towards_dharchula",
+        "inbound": "towards_pithoragarh"
+      },
+      "sparse_coverage_default": true,
+      "field_verified": false
+    },
+    {
+      "segment_id": "SEG_PTG_05",
+      "order": 5,
+      "name": "Baluwakot - Dharchula",
+      "highway": "NH-9",
+      "start_place": "Baluwakot",
+      "end_place": "Dharchula",
+      "start_coords": [29.8082, 80.4390],
+      "end_coords": [29.8471, 80.5195],
+      "approx_distance_km": 13,
+      "intermediate_places": ["Dharchula approach"],
+      "bridges": ["Dharchula Kali Suspension Bridge"],
+      "direction_labels": {
+        "outbound": "towards_dharchula",
+        "inbound": "towards_pithoragarh"
+      },
+      "sparse_coverage_default": false,
+      "field_verified": false
+    },
+    {
+      "segment_id": "SEG_PTG_06",
+      "order": 6,
+      "name": "Dharchula - Kulagad Bridge",
+      "highway": "Dharchula-Tawaghat Road",
+      "start_place": "Dharchula",
+      "end_place": "Kulagad Bridge",
+      "start_coords": [29.8471, 80.5195],
+      "end_coords": [29.9050, 80.5600],
+      "approx_distance_km": 9,
+      "intermediate_places": ["Kulagad ravine"],
+      "bridges": ["Kulagad Bailey Bridge"],
+      "direction_labels": {
+        "outbound": "towards_tawaghat",
+        "inbound": "towards_dharchula"
+      },
+      "sparse_coverage_default": true,
+      "field_verified": false
+    },
+    {
+      "segment_id": "SEG_PTG_07",
+      "order": 7,
+      "name": "Kulagad Bridge - Tawaghat",
+      "highway": "Dharchula-Tawaghat Road",
+      "start_place": "Kulagad Bridge",
+      "end_place": "Tawaghat",
+      "start_coords": [29.9050, 80.5600],
+      "end_coords": [29.9582, 80.6006],
+      "approx_distance_km": 10,
+      "intermediate_places": ["Dhauliganga confluence approach"],
+      "bridges": ["Tawaghat Crossing"],
+      "direction_labels": {
+        "outbound": "towards_tawaghat",
+        "inbound": "towards_dharchula"
+      },
+      "sparse_coverage_default": true,
+      "field_verified": false
+    }
+  ]
+}
