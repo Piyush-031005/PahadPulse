@@ -1,0 +1,48 @@
+# Sensitive data & PII vault (Note: gitignore is NOT encryption; encrypt at rest separately)
+data/raw_vault/
+*.wav
+*.mp3
+*.ogg
+*.m4a
+*.webm
+*.aac
+
+# Databases & local state
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets & environment config
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend (React + Vite)
+node_modules/
+frontend/**/dist/
+frontend/**/.vite/
+*.local
+
+# ML checkpoints & large local caches
+*.pt
+*.pth
+*.bin
+*.safetensors
+.cache/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
