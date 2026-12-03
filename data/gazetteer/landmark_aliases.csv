@@ -1,0 +1,50 @@
+alias,canonical_name,segment_id,landmark_type,language_script,is_ambiguous,notes
+pithoragarh,Pithoragarh,SEG_PTG_01,town,en,false,District HQ and corridor origin
+पिथौरागढ़,Pithoragarh,SEG_PTG_01,town,hi,false,Hindi Devanagari spelling
+pithoragadh,Pithoragarh,SEG_PTG_01,town,hinglish,false,Common phonetic spelling
+satgarh,Satgarh,SEG_PTG_01,village,en,false,Intermediate stop on Pithoragarh-Ogla stretch
+सतगढ़,Satgarh,SEG_PTG_01,village,hi,false,Hindi Devanagari spelling
+kanalichhina,Kanalichhina,SEG_PTG_01,town,en,false,Major intermediate market
+कनालीछीना,Kanalichhina,SEG_PTG_01,town,hi,false,Hindi Devanagari spelling
+kanalichina,Kanalichhina,SEG_PTG_01,town,hinglish,false,Single-h transliteration variant
+charma,Charma,SEG_PTG_01,village,en,false,Intermediate village
+चर्मा,Charma,SEG_PTG_01,village,hi,false,Hindi Devanagari spelling
+devalthal,Devalthal,SEG_PTG_01,village,en,false,Intermediate village/junction
+देवलथल,Devalthal,SEG_PTG_01,village,hi,false,Hindi Devanagari spelling
+ogla,Ogla,SEG_PTG_01|SEG_PTG_02,junction,en,true,Boundary between SEG_PTG_01 and SEG_PTG_02; ask direction
+ओगला,Ogla,SEG_PTG_01|SEG_PTG_02,junction,hi,true,Boundary junction
+askot,Askot,SEG_PTG_02|SEG_PTG_03,town,en,true,Boundary between SEG_PTG_02 and SEG_PTG_03; ask direction
+अस्कोट,Askot,SEG_PTG_02|SEG_PTG_03,town,hi,true,Hindi Devanagari spelling
+askote,Askot,SEG_PTG_02|SEG_PTG_03,town,hinglish,true,Alternate English transliteration
+gori ganga bridge,Gori Ganga Bridge (Askot),SEG_PTG_02,bridge,en,false,Bridge near Askot
+गोरी गंगा पुल,Gori Ganga Bridge (Askot),SEG_PTG_02,bridge,hi,false,Hindi name
+gori ganga pul,Gori Ganga Bridge (Askot),SEG_PTG_02,bridge,hinglish,false,Spoken Hindi/Hinglish form
+jauljibi,Jauljibi,SEG_PTG_03|SEG_PTG_04,town,en,true,Kali-Gori confluence town
+जौलजीबी,Jauljibi,SEG_PTG_03|SEG_PTG_04,town,hi,true,Hindi Devanagari spelling
+joljibi,Jauljibi,SEG_PTG_03|SEG_PTG_04,town,hinglish,true,Phonetic variant
+sangam,Kali-Gori Sangam,SEG_PTG_03,landmark,hinglish,false,Confluence at Jauljibi
+jauljibi bridge,Jauljibi Kali Bridge,SEG_PTG_03,bridge,en,false,Cross-border/river bridge at Jauljibi
+jauljibi pul,Jauljibi Kali Bridge,SEG_PTG_03,bridge,hinglish,false,Spoken form
+baluwakot,Baluwakot,SEG_PTG_04|SEG_PTG_05,town,en,true,Boundary between SEG_PTG_04 and SEG_PTG_05
+बलुवाकोट,Baluwakot,SEG_PTG_04|SEG_PTG_05,town,hi,true,Hindi Devanagari spelling
+balwakot,Baluwakot,SEG_PTG_04|SEG_PTG_05,town,hinglish,true,Dropped-u phonetic variant
+dharchula,Dharchula,SEG_PTG_05|SEG_PTG_06,town,en,true,Major hub; ask towards Pithoragarh or Tawaghat
+धारचूला,Dharchula,SEG_PTG_05|SEG_PTG_06,town,hi,true,Hindi Devanagari spelling
+dharchoola,Dharchula,SEG_PTG_05|SEG_PTG_06,town,hinglish,true,Long-oo transliteration
+dharchula road,Dharchula Corridor,SEG_PTG_01|SEG_PTG_02|SEG_PTG_03|SEG_PTG_04|SEG_PTG_05,corridor,hinglish,true,Generic corridor phrase; needs landmark or direction
+dharchula bridge,Dharchula Kali Suspension Bridge,SEG_PTG_05,bridge,en,false,Bridge at Dharchula
+dharchula pul,Dharchula Kali Suspension Bridge,SEG_PTG_05,bridge,hinglish,false,Spoken form
+kulagad,Kulagad Bridge,SEG_PTG_06,bridge,en,false,Known landslide/Bailey bridge bottleneck ~9 km past Dharchula
+कुलागाड़,Kulagad Bridge,SEG_PTG_06,bridge,hi,false,Hindi Devanagari spelling
+kulgarh,Kulagad Bridge,SEG_PTG_06,bridge,hinglish,false,Alternate spelling in news/speech
+koolagarh,Kulagad Bridge,SEG_PTG_06,bridge,hinglish,false,Phonetic variant
+kulagad bridge,Kulagad Bailey Bridge,SEG_PTG_06,bridge,en,false,Bailey bridge crossing
+kulagad pul,Kulagad Bailey Bridge,SEG_PTG_06,bridge,hinglish,false,Spoken form
+tawaghat,Tawaghat,SEG_PTG_07,town,en,false,Upper corridor staging point near Dhauliganga confluence
+तवाघाट,Tawaghat,SEG_PTG_07,town,hi,false,Hindi Devanagari spelling
+tavaghat,Tawaghat,SEG_PTG_07,town,hinglish,false,v-for-w transliteration
+bridge,Generic Bridge Reference,SEG_PTG_02|SEG_PTG_03|SEG_PTG_05|SEG_PTG_06,bridge,en,true,Triggers 1-tap bridge disambiguation question
+pul,Generic Bridge Reference,SEG_PTG_02|SEG_PTG_03|SEG_PTG_05|SEG_PTG_06,bridge,hinglish,true,Triggers 1-tap bridge disambiguation question
+पुल,Generic Bridge Reference,SEG_PTG_02|SEG_PTG_03|SEG_PTG_05|SEG_PTG_06,bridge,hi,true,Triggers 1-tap bridge disambiguation question
+pulia,Small Culvert / Bridge,SEG_PTG_02|SEG_PTG_03|SEG_PTG_05|SEG_PTG_06,bridge,hinglish,true,Triggers 1-tap clarification
+पुलिया,Small Culvert / Bridge,SEG_PTG_02|SEG_PTG_03|SEG_PTG_05|SEG_PTG_06,bridge,hi,true,Triggers 1-tap clarification
